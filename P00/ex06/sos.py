@@ -47,10 +47,10 @@ def get_morse_dictionary() -> dict[str, str]:
 def main() -> None:
     """Retrieve user input and display its morse translation."""
     if len(argv) != 2:
-        print("AssertionError: wrong number of arguments")
+        print("AssertionError: the arguments are bad")
         return
     if not argv[1]:
-        print("AssertionError: an empty argument is provided")
+        print("AssertionError: the arguments are bad")
         return
     if not argv[1].isascii():
         print("AssertionError: the arguments are bad")
