@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["ft_package"]
+
+[project]
+name = "ft_package"
+version = "0.0.1"
+description = "Count how many times a given value appears in a list."
+authors = [
+    { name = "doley"},
+    {email = "doley@student.42angouleme.fr "}]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://github.com/doooriian/Python-for-Data-Science/tree/main/P00/ex09"
