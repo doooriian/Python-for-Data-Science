@@ -36,7 +36,10 @@ def main() -> None:
         return
     if len(argv) == 1 or not argv[1]:
         print("What is the text to count?")
-        input_string = stdin.readline()
+        try:
+            input_string = stdin.readline()
+        except KeyboardInterrupt:
+            return
     else:
         input_string = argv[1]
 
